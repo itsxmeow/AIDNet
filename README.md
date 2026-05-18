@@ -274,28 +274,28 @@ AIDNet is more than software—it's a community and a standard. We welcome contr
 
 ## 📈 Roadmap
 
-### Phase 1: Core Protocol (Q1 2024)
+### Phase 1: Core Protocol (Q1 2026)
 - [x] Basic mDNS service discovery
 - [x] AI capability description schema
 - [ ] Python SDK 1.0
 - [ ] Security foundation
 - [ ] Comprehensive documentation
 
-### Phase 2: Ecosystem Growth (Q2-Q3 2024)
+### Phase 2: Ecosystem Growth (Q2-Q3 2026)
 - [ ] JavaScript/TypeScript SDK
 - [ ] Go SDK
 - [ ] Web administration interface
 - [ ] Plugin system for extensibility
 - [ ] Performance optimization
 
-### Phase 3: Production Ready (Q4 2024)
+### Phase 3: Production Ready (Q4 2026)
 - [ ] Enterprise features (RBAC, auditing)
 - [ ] High availability clustering
 - [ ] Advanced routing and load balancing
 - [ ] Formal protocol specification
 - [ ] Certification program
 
-### Phase 4: Standardization (2025)
+### Phase 4: Standardization (2027)
 - [ ] IETF/ISO standardization proposal
 - [ ] Reference implementations in multiple languages
 - [ ] Vendor certification program
